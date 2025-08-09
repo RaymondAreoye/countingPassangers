@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: wheat;
+}
+
+.people{
+    backdrop-filter: blur(10px);
+    margin: auto;
+    background-image: url(train.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 100px;
+    border-radius: 20px;
+    margin-top: 10%;
+    position: relative;
+    border: 4px solid black;
+    min-height: 100PX;
+    width: 500px;
+    max-width: 4500px;
+    text-align: center;
+}
+.hh{
+    color: darkred;
+    text-shadow: -2px 2px 1px darkkhaki;
+}
+.h-1{
+    text-shadow: -3px 2px 1px darkred;
+    padding-bottom: 25px;
+    color: darkkhaki;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+p{
+    margin-top: 15px;
+    background-color: wheat;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    padding: 5px;
+    font-family: 'Times New Roman', Times, serif;
+}
+#wel-btn{
+    padding: 10px;
+    background-color:#E7DDCF ;
+    width: 290px;
+    border-radius: 10px;
+    border: 2px dotted black;
+    margin-bottom: 10px;
+    font-style: italic;
+    transition: transform 0.4s ease;
+}
+#wel-btn:hover{
+    transform: translateY(3px);
+}
+#save-btn{
+    padding: 10px;
+    width: 290px;
+    border-radius: 10px;
+    border: 2px dotted black;
+    background-color: darkkhaki;
+    font-style: italic;
+    transition: transform 0.4s ease;
+    
+}
+#save-btn:hover{
+    transform: translateY(-3px);
+}
+#reset-btn{
+    padding: 10px;
+    width: 100px;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 10px;
+    background-color: burlywood;
+    font-style: italic;
+    transition: transform 0.4s ease;
+}
+#reset-btn:hover{
+    transform: translateY(3px);
+}
